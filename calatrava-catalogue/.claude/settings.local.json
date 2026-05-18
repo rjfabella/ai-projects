@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"D:/github/ai-projects/calatrava-catalogue\" status)",
+      "Bash(git -C \"D:/github/ai-projects/calatrava-catalogue\" diff)",
+      "Bash(git -C \"D:/github/ai-projects/calatrava-catalogue\" log --oneline -5)"
+    ]
+  }
+}
