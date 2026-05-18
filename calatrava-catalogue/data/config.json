@@ -1,0 +1,21 @@
+{
+  "tagline": "Experience Fun. Experience Calatrava.",
+  "logo": "resources/images/logo_calatravatourism.jpg",
+  "fbPage": "calatravatourismcouncil",
+  "fbToken": "",
+  "carouselImages": [
+    "resources/images/image_carousel1.jpg",
+    "resources/images/image_carousel2.jpg",
+    "resources/images/image_carousel3.jpg",
+    "resources/images/image_carousel4.jpg",
+    "resources/images/image_carousel5.jpg"
+  ],
+  "videos": [
+    {
+      "tag": "🎬 Watch",
+      "title": "Paangisraan 2026",
+      "description": "A glimpse into Calatrava's vibrant culture and festivities — as captured by the Calatrava Tourism Council.",
+      "embedSrc": "https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1700569717615240%2F&show_text=false&width=560&t=0"
+    }
+  ]
+}

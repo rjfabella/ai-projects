@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Tinagong Dagat",
+    "category": "beach",
+    "emoji": "🏝️",
+    "gradient": "linear-gradient(135deg,#11D3A6,#0A3D62)",
+    "tag": "🏖️ Beach / Lagoon",
+    "tagColor": "#0d9a7a",
+    "tagBg": "rgba(17,211,166,0.12)",
+    "desc": "A hidden coastal lagoon known for swimming and island-hopping. Access secluded sections via local boat packages (~PHP 3,000 / 10 pax).",
+    "fee": "₱20",
+    "location": "Brgy. Talisay, Calatrava",
+    "access": "Reach via Brgy. Talisay. Accredited private diving groups available for tours.",
+    "coords": [12.9090, 121.9960]
+  },
+  {
+    "name": "Lapus-Lapus Beach",
+    "category": "beach",
+    "emoji": "🌅",
+    "gradient": "linear-gradient(135deg,#FF6FAE,#FF6B35)",
+    "tag": "🏖️ Beach",
+    "tagColor": "#c94a1a",
+    "tagBg": "rgba(255,107,53,0.1)",
+    "desc": "Swim, snorkel, or cliff-jump along Calatrava's most iconic coastline. Nearby Dolphin Beach offers a quieter retreat.",
+    "fee": null,
+    "location": "Brgy. Talisay, Calatrava",
+    "access": "Reach via Brgy. Talisay. Secluded cliff-jump spots require a boat tour.",
+    "coords": [12.9120, 122.0001]
+  },
+  {
+    "name": "Salingpaca Falls",
+    "category": "falls",
+    "emoji": "💧",
+    "gradient": "linear-gradient(135deg,#5DADE2,#154360)",
+    "tag": "💧 Waterfall",
+    "tagColor": "#1b5980",
+    "tagBg": "rgba(93,173,226,0.14)",
+    "desc": "A trekking-friendly waterfall tucked deep in Calatrava's interior — perfect for an afternoon swim after the hike.",
+    "fee": null,
+    "location": "Brgy. Pangulo, Calatrava",
+    "access": "Local guide recommended. Trek conditions vary with weather.",
+    "coords": null
+  },
+  {
+    "name": "Kalipay Falls",
+    "category": "falls",
+    "emoji": "🌊",
+    "gradient": "linear-gradient(135deg,#00B4D8,#023E8A)",
+    "tag": "💧 Waterfall",
+    "tagColor": "#1b5980",
+    "tagBg": "rgba(93,173,226,0.14)",
+    "desc": "Scenic forest waterfall favored by hikers and swimmers. Often paired with cave or trail itineraries.",
+    "fee": null,
+    "location": "Brgy. Balogo, Calatrava",
+    "access": "Local guide recommended. Pair with Guyangan Caves for a full-day adventure.",
+    "coords": null
+  },
+  {
+    "name": "Guyangan Caves",
+    "category": "cave",
+    "emoji": "🕳️",
+    "gradient": "linear-gradient(135deg,#6B4226,#1C1C3A)",
+    "tag": "⛰️ Cave",
+    "tagColor": "#6B4226",
+    "tagBg": "rgba(107,66,38,0.12)",
+    "desc": "Calatrava's signature spelunking destination. A guided itinerary is mandatory — and the descent is worth every step.",
+    "fee": null,
+    "location": "Mimaropa region · Calatrava",
+    "access": "LGU-accredited guide mandatory. Coordinate via Municipal Tourism Office.",
+    "coords": null
+  }
+]

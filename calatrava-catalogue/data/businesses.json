@@ -1,0 +1,93 @@
+[
+  {
+    "name": "iKonnect Main Office",
+    "category": "connectivity",
+    "emoji": "📡",
+    "gradient": "linear-gradient(135deg,#11D3A6,#0A3D62)",
+    "tag": "📡 Connectivity",
+    "tagColor": "#0d9a7a",
+    "tagBg": "rgba(17,211,166,0.12)",
+    "desc": "Seeding point for managed WiFi services across town — the de facto co-working backbone for Calatrava nomads.",
+    "location": "Poblacion (verify exact address locally)",
+    "notes": "Managed WiFi · Co-working potential",
+    "coords": null
+  },
+  {
+    "name": "Turtle Cove Island Resort",
+    "category": "stay",
+    "emoji": "🐢",
+    "gradient": "linear-gradient(135deg,#FF6FAE,#FFD23F)",
+    "tag": "🛏️ Beach Resort",
+    "tagColor": "#c94a1a",
+    "tagBg": "rgba(255,107,53,0.1)",
+    "desc": "Beach hotel with a private shoreline in Talisay. A relaxing base for short or extended stays — verify WiFi status before booking.",
+    "location": "1 Turtle Street, Talisay",
+    "notes": "Private beach · WiFi: verify",
+    "coords": [12.9150, 122.0020]
+  },
+  {
+    "name": "Horizon Hotel Romblon",
+    "category": "stay",
+    "emoji": "🏨",
+    "gradient": "linear-gradient(135deg,#5DADE2,#154360)",
+    "tag": "🛏️ Spa Hotel",
+    "tagColor": "#1b5980",
+    "tagBg": "rgba(93,173,226,0.14)",
+    "desc": "Spa hotel near Romblon town with free WiFi and consistently high ratings. Confirm long-stay rates for nomad-friendly packages.",
+    "location": "Sitio Lusod, Brgy. Lonos (Romblon)",
+    "notes": "Free WiFi · Spa · Top-rated",
+    "coords": [12.6710, 122.2730]
+  },
+  {
+    "name": "Melberto's Restaurant",
+    "category": "eat",
+    "emoji": "🍲",
+    "gradient": "linear-gradient(135deg,#FF6B35,#C0392B)",
+    "tag": "🍽️ Restaurant",
+    "tagColor": "#b8431d",
+    "tagBg": "rgba(255,107,53,0.1)",
+    "desc": "Local favorite for Filipino comfort food — a go-to for residents and visiting nomads alike.",
+    "location": "Poblacion, Calatrava",
+    "notes": "Filipino · Local favorites · WiFi: verify",
+    "coords": null
+  },
+  {
+    "name": "Ashley Bakeshop & Restaurant",
+    "category": "eat",
+    "emoji": "🥐",
+    "gradient": "linear-gradient(135deg,#F39C12,#FFD23F)",
+    "tag": "🍽️ Restaurant / Bakery",
+    "tagColor": "#9b6b08",
+    "tagBg": "rgba(243,156,18,0.1)",
+    "desc": "Bakery and casual restaurant offering fresh baked goods plus full meals — solid breakfast and coffee stop.",
+    "location": "Poblacion, Calatrava",
+    "notes": "Bakery · Meals · WiFi: verify",
+    "coords": null
+  },
+  {
+    "name": "Waves & Weights Gym",
+    "category": "wellness",
+    "emoji": "💪",
+    "gradient": "linear-gradient(135deg,#27AE60,#1A5C38)",
+    "tag": "💪 Wellness",
+    "tagColor": "#1a7a43",
+    "tagBg": "rgba(39,174,96,0.1)",
+    "desc": "Seeding point for fitness facilities in town — keep your routine going even on island time.",
+    "location": "Verify locally",
+    "notes": "Gym · Wellness · Local seed",
+    "coords": null
+  },
+  {
+    "name": "Generic Drugstore",
+    "category": "essentials",
+    "emoji": "💊",
+    "gradient": "linear-gradient(135deg,#E74C3C,#FF6FAE)",
+    "tag": "💊 Pharmacy",
+    "tagColor": "#922B21",
+    "tagBg": "rgba(231,76,60,0.1)",
+    "desc": "Covers core pharmaceutical needs — over-the-counter meds, prescriptions, and basic medical supplies.",
+    "location": "Poblacion (Main Street)",
+    "notes": "Pharmacy essentials",
+    "coords": null
+  }
+]

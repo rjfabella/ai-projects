@@ -1,0 +1,50 @@
+[
+  {
+    "title": "3-Day Nomad Relaxation",
+    "theme": "Connectivity · Secluded Beaches",
+    "emoji": "🏖️",
+    "focus": "Built around the iKonnect seed network in town, this itinerary lets you stay online while easing into Calatrava's most accessible beaches.",
+    "days": [
+      {
+        "day": 1,
+        "title": "Settle in Poblacion.",
+        "text": "Connect to iKonnect, set up your remote-work base, and dine at Melberto's or Ashley Bakeshop."
+      },
+      {
+        "day": 2,
+        "title": "Lapus-Lapus Beach via Brgy. Talisay.",
+        "text": "Swim the proper section or book a quick boat to Dolphin Beach for a quieter retreat."
+      },
+      {
+        "day": 3,
+        "title": "Turtle Cove Island Resort.",
+        "text": "End the trip with a private-beach day in Talisay — bring the laptop or fully unplug."
+      }
+    ],
+    "note": "💡 Confirm WiFi performance with your hotel before arrival — managed coverage varies by location."
+  },
+  {
+    "title": "Adventure Spelunking",
+    "theme": "Caves · Waterfalls · Off-Grid",
+    "emoji": "⛰️",
+    "focus": "Trade WiFi for adrenaline. This itinerary pairs Calatrava's signature cave system with two iconic waterfall swims — guide required.",
+    "days": [
+      {
+        "day": 1,
+        "title": "Guyangan Caves expedition.",
+        "text": "Book an LGU-accredited guide. Mandatory itinerary briefing — full day of spelunking."
+      },
+      {
+        "day": 2,
+        "title": "Kalipay Falls in Brgy. Balogo.",
+        "text": "Cool-down swim with a guided trek through forested trails."
+      },
+      {
+        "day": 3,
+        "title": "Salingpaca Falls in Brgy. Pangulo.",
+        "text": "A final scenic trek before returning to town for rest and resupply."
+      }
+    ],
+    "note": "⚠️ LGU-accredited guides are mandatory for Guyangan Caves. Arrange in advance with the Municipal Tourism Office."
+  }
+]
